@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Educational Library</title>
+  <link rel="stylesheet" href="content.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="burger-menu" id="burgerBtn" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-right" id="navMenu">
+        <a class="btn-link" href="#" id="add-files" style="display: flex;">add file</a>
+        <a class="btn-link" href="#" id="username" title="log out"></a>
+       
+        
+      </nav>
+      <div class="search-bar">
+        <form class="search-form" id="search-form">
+          <button type="submit" class="search-button" aria-label="Search">
+            <svg viewBox="0 0 24 24"><path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+          </button>
+          <input type="search" name="q" class="search-input" id="search" placeholder="Search course ..." required>
+        </form>
+      </div>
+      <div class="logo-container">
+        <a href="home.html">
+          <img src="/frontend/assets/project2.png" alt="Library logo" class="brand-logo-img">
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="spacer"></div>
+
+  <main>
+    <div class="frame-wrapper">
+      <div class="frame" id="frame">
+        
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 Smart Educational Library</p>
+  </footer>
+</body>
+</html>

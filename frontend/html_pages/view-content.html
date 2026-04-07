@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>View Page</title>
+    <link rel="stylesheet" href="/frontend/css/view-content.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <div class="burger-wrapper">
+          <input type="checkbox" id="burger-toggle" class="burger-checkbox" />
+          <label for="burger-toggle" class="burger-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </label>
+
+          <nav class="nav-right">
+            <a class="btn-link" href="#" id="GoBack">Content</a>
+            <a class="btn-link" href="#" id="username" title="log out"></a>
+          </nav>
+        </div>
+
+        <div class="search-bar">
+          <form action="search.html" method="get" class="search-form">
+            <button type="submit" class="search-button">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5c0-3.59-2.91-6.5-6.5-6.5S3 5.91 3 9.5c0 3.59 2.91 6.5 6.5 6.5 1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 5L20.49 19l-5-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"
+                />
+              </svg>
+            </button>
+            <input
+              type="search"
+              name="q"
+              class="search-input"
+              placeholder="Search course ..."
+              required
+            />
+          </form>
+        </div>
+
+        <div class="logo-container">
+          <a href="home.html">
+            <img
+              src="/frontend/assets/project2.png"
+              alt="Library logo"
+              class="brand-logo-img"
+            />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="spacer"></div>
+
+    <main class="dashboard">
+      <section class="files-section">
+        <div class="files-container">
+          <h2>Files</h2>
+          <div class="card-row single-center">
+            <div class="card" id="file">
+              <div class="icon"><div class="icon-file"></div></div>
+              <h3>File</h3>
+              <p id="file-title">Single file content</p>
+              <select id="sel">
+                <option value="">اختر الكلمة</option>
+              </select>
+              <a href="#" class="contact-btn" id="file-view-btn">View</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>YouTube</h2>
+        <div class="card-row" id="yt-row">
+          <h3>choose keyword first</h3>
+        </div>
+      </section>
+
+      <section>
+        <h2>Google</h2>
+        <div class="card-row" id="google-row">
+          <h3>choose keyword first</h3>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2025 Smart Educational Library</p>
+    </footer>
+  </body>
+</html>
